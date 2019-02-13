@@ -1,8 +1,8 @@
 # 網頁設計 (金門大學 / 資訊工程系 106 下學期 )
 
-類型   | 書籍                | 作者
+類型   | 書籍                | 說明
 -------|---------------------|----------
-主要教材 | <http://www.runoob.com/> |  [菜鸟教程](http://www.runoob.com/) | 
+主要教材 | [菜鸟教程](http://www.runoob.com/) | [HTML](http://www.runoob.com/html/html-tutorial.html) / [CSS](http://www.runoob.com/css/css-tutorial.html) / [JavaScript](http://www.runoob.com/js/js-tutorial.html) / [DOM](http://www.runoob.com/htmldom/htmldom-tutorial.html) / [Bootstrap](http://www.runoob.com/bootstrap4/bootstrap4-tutorial.html)
 教科書 | [專為中學生寫的 JavaScript 程式書](https://misavo.com/view/jsh/) | 陳鍾誠
 教科書 | [用 JavaScript 設計網站](https://misavo.com/view/jsw/) | 陳鍾誠
 教科書 | [學習 JavaScript 進階技術](https://misavo.com/view/jsa/) | 陳鍾誠
