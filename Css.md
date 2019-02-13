@@ -1,6 +1,6 @@
 # CSS 網頁排版樣式
 
-* BEM 方法 -- https://en.bem.info/methodology/
+* BEM 方法 -- https://en.bem.info/methodology/ (重要!)
 * Grid
   * https://www.w3schools.com/css/css_grid.asp
   * [格線佈局的基本概念](https://developer.mozilla.org/zh-TW/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
