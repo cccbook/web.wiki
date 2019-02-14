@@ -1,4 +1,5 @@
 * 第 1 週 : 簡介 -- github/fork/陳鍾誠的電子書/菜鳥教程/vscode/markdown
+  * 先調查學過 HTML 的有多少 ....
 * 第 2 週 : HTML -- git clone/add/commit/push/當場寫 HTML 標記範例/link/img/table/form/.../
   * http://www.runoob.com/html/html-tutorial.html
   * 先不用看 HTML5 的部分，但是可以看 audio/video 標記，其他部份等學會 JavaScript 再看！
