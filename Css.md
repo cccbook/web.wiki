@@ -1,8 +1,8 @@
 # CSS 網頁排版樣式
 
 * Box-Model -- https://www.w3schools.com/css/css_boxmodel.asp
-* Flex-Layout -- https://css-tricks.com/snippets/css/a-guide-to-flexbox/
-* BEM 方法 -- https://en.bem.info/methodology/ (重要!)
+* Flex-Layout -- https://css-tricks.com/snippets/css/a-guide-to-flexbox/ (讚!)
+* BEM 方法 -- https://en.bem.info/methodology/ (概念!)
 * Grid
   * https://www.w3schools.com/css/css_grid.asp
   * [格線佈局的基本概念](https://developer.mozilla.org/zh-TW/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
