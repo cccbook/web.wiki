@@ -5,9 +5,6 @@
 * [JavaScript](JavaScript)
 * [Node.js](NodeJs)
 * [Vanilla.js](VanillaJs)
-* [jQuery](JQuery)
-* [Electron.js](ElectronJs)
-* [Firebase](Firebase)
 * [Es6](Es6)
 
 ## 課程資源
@@ -17,3 +14,9 @@
 * [參考資源](reference)
 * [專案](project)
 * [工具](tool)
+
+## 補充
+
+* [jQuery](JQuery)
+* [Electron.js](ElectronJs)
+* [Firebase](Firebase)
