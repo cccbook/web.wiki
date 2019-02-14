@@ -1,7 +1,8 @@
-* 第 1 週 : 簡介 -- github/fork/陳鍾誠的電子書/菜鳥教程/vscode/markdown
+* 第 1 週 : 簡介 -- github/fork/陳鍾誠的電子書/菜鳥教程/vscode
   * 先調查學過 HTML 的有多少 ....
-* 第 2 週 : HTML -- git clone/add/commit/push/當場寫 HTML 標記範例/link/img/table/form/.../
-  * http://www.runoob.com/html/html-tutorial.html
+  * HTML -- http://www.runoob.com/html/html-tutorial.html (範例/link/img/table/form/.../)
+  * markdown
+* 第 2 週 : HTML -- git clone/add/commit/push/
   * 先不用看 HTML5 的部分，但是可以看 audio/video 標記，其他部份等學會 JavaScript 再看！
 * 第 3 週 : CSS -- style/link/div/transform/a:hover/....
   * http://www.runoob.com/css/css-tutorial.html (可以連 CSS3 一起看,先看到『偽元素』 -- 『導航欄』放下週) 
