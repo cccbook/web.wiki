@@ -1,6 +1,7 @@
 # CSS 網頁排版樣式
 
 * Box-Model -- https://www.w3schools.com/css/css_boxmodel.asp
+* Flex-Layout -- https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * BEM 方法 -- https://en.bem.info/methodology/ (重要!)
 * Grid
   * https://www.w3schools.com/css/css_grid.asp
