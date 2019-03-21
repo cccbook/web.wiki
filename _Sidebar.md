@@ -2,6 +2,7 @@
 
 * [HTML](Html)
 * [CSS](Css)
+* [SCSS](Scss)
 * [JavaScript](JavaScript)
 * [Node.js](NodeJs)
 * [Vanilla.js](VanillaJs)
