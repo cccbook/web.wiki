@@ -17,6 +17,8 @@
     * 水平导航条实例 -- http://www.runoob.com/try/try.php?filename=trycss_navbar_horizontal_black&basepath=0
     * http://www.runoob.com/try/try.php?filename=trycss_navbar_horizontal_dividers&basepath=0
     * http://www.runoob.com/try/try.php?filename=trycss_navbar_horizontal_black_fixed&basepath=0
+* 下拉菜單 -- http://www.runoob.com/css/css-dropdowns.html
+    * 下拉内容的对齐方式 -- http://www.runoob.com/try/try.php?filename=trycss_dropdown_right
 * Flex-Layout -- https://css-tricks.com/snippets/css/a-guide-to-flexbox/ (讚!)
   * Demo Flexbox 3 -- https://codepen.io/chriscoyier/pen/vWEMWw (經典排版)
   * https://www.w3schools.com/css/css3_flexbox.asp
