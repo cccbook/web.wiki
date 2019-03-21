@@ -1,11 +1,22 @@
 # CSS 網頁排版樣式
 
+## 基礎
+
 * Box-Model -- https://www.w3schools.com/css/css_boxmodel.asp
 * Position -- https://www.w3schools.com/css/css_positioning.asp
 * 顯示隱藏 -- http://www.runoob.com/css/css-display-visibility.html
 * 浮動 -- http://www.runoob.com/css/css-float.html
 * Z-index -- https://www.w3schools.com/cssref/pr_pos_z-index.asp
     * http://www.webtech.tw/info.php?tid=36
+
+## 布局
+
+* CSS 导航栏 -- http://www.runoob.com/css/css-navbar.html
+    * http://www.runoob.com/try/try.php?filename=trycss_navbar_vertical
+    * 全屏高度的固定导航条 -- http://www.runoob.com/try/try.php?filename=trycss_navbar_vertical_fixed&basepath=0
+    * 水平导航条实例 -- http://www.runoob.com/try/try.php?filename=trycss_navbar_horizontal_black&basepath=0
+    * http://www.runoob.com/try/try.php?filename=trycss_navbar_horizontal_dividers&basepath=0
+    * http://www.runoob.com/try/try.php?filename=trycss_navbar_horizontal_black_fixed&basepath=0
 * Flex-Layout -- https://css-tricks.com/snippets/css/a-guide-to-flexbox/ (讚!)
   * Demo Flexbox 3 -- https://codepen.io/chriscoyier/pen/vWEMWw (經典排版)
   * https://www.w3schools.com/css/css3_flexbox.asp
