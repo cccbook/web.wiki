@@ -6,7 +6,7 @@
 * [JavaScript](JavaScript)
 * [Node.js](NodeJs)
 * [Vanilla.js](VanillaJs)
-* [Es6](Es6)
+* [新技術](New)
 * [問題集](question)
 
 ## 課程資源
