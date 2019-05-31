@@ -3,7 +3,8 @@
 ## 基礎
 
 * Box-Model -- https://www.w3schools.com/css/css_boxmodel.asp
-* Position -- https://www.w3schools.com/css/css_positioning.asp
+* Position -- http://www.see-design.com.tw/i/css_position.html （讚！）
+    * https://www.w3schools.com/css/css_positioning.asp
 * 顯示隱藏 -- http://www.runoob.com/css/css-display-visibility.html
 * 浮動 -- http://www.runoob.com/css/css-float.html
 * Z-index -- https://www.w3schools.com/cssref/pr_pos_z-index.asp
