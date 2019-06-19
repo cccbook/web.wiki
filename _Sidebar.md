@@ -22,3 +22,5 @@
 * [jQuery](JQuery)
 * [Electron.js](ElectronJs)
 * [Firebase](Firebase)
+* [Chrome插件](ChromeExtension)
+* [VsCode插件](VsCodeExtension)
